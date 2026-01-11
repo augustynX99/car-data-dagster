@@ -1,0 +1,6 @@
+.venv
+*.duckdbb
+venv/
+.env/
+__pycache__/
+*.pyc
